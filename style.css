@@ -132,6 +132,7 @@ button {
 
   font-size: 18px;
   font-weight: bold;
+  color: black;
 
   border: none;
   border-radius: 8px;
@@ -148,8 +149,6 @@ button {
   background-color: #f0ad4e;
   color: white;
 }
-
-
 
 /* ボタンの操作 */
 
