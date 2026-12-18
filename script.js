@@ -11,14 +11,84 @@ const defaultSettings = {
     {
       type: "blind",
       small: 2,
-      big: 4,
+      big: 3,
       time: 30,
     },
 
     {
       type: "blind",
-      small: 4,
-      big: 8,
+      small: 3,
+      big: 5,
+      time: 30,
+    },
+
+    {
+      type: "blind",
+      small: 5,
+      big: 10,
+      time: 30,
+    },
+
+    {
+      type: "blind",
+      small: 10,
+      big: 15,
+      time: 30,
+    },
+
+    {
+      type: "blind",
+      small: 10,
+      big: 20,
+      time: 30,
+    },
+
+    {
+      type: "blind",
+      small: 15,
+      big: 30,
+      time: 30,
+    },
+
+    {
+      type: "blind",
+      small: 20,
+      big: 40,
+      time: 30,
+    },
+
+    {
+      type: "blind",
+      small: 30,
+      big: 60,
+      time: 30,
+    },
+
+    {
+      type: "blind",
+      small: 40,
+      big: 80,
+      time: 30,
+    },
+
+    {
+      type: "blind",
+      small: 50,
+      big: 100,
+      time: 30,
+    },
+
+    {
+      type: "blind",
+      small: 100,
+      big: 150,
+      time: 30,
+    },
+
+    {
+      type: "blind",
+      small: 100,
+      big: 200,
       time: 30,
     },
   ],
